@@ -36,6 +36,7 @@ export const Navigation = () => {
                 <Route key={path} path={path} component={Component} />
               ))
             }
+            <Route  path="/*" component={routes[0].Component} />
           </Switch>
         </div>
       </Router>
