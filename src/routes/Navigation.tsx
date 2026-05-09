@@ -33,9 +33,7 @@ export const Navigation = () => {
           <Switch>
             {
               routes.map(({path, Component}) => (
-                <Route key={path} path={path}>
-                  {Component}
-                </Route>
+                <Route key={path} path={path} component={Component} />
               ))
             }
           </Switch>
