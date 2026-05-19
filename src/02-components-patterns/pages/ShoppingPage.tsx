@@ -1,4 +1,5 @@
 import { ProductCard, ProductImage, ProductTitle, ProductButtons } from "../components"
+import  '../styles/custom-styles.css';
 
 
 const product = {
@@ -18,19 +19,41 @@ export const ShoppingPage = () => {
           flexWrap: 'wrap'
         }}>
 
-          <ProductCard product={ product }>
+          <ProductCard 
+            product={ product }
+            className="bg-dark text-white"
+          >
 
-            <ProductCard.Image />
-            <ProductCard.Title title={'Café'}/>
-            <ProductCard.Buttons />
+            <ProductCard.Image className="custom-image"/>
+            <ProductCard.Title title={'Café'} className="text-bold"/>
+            <ProductCard.Buttons className="custom-button"/>
 
           </ProductCard>
 
-          <ProductCard product={ product }>
+          <ProductCard 
+            product={ product }
+            className="bg-dark text-white"
+          >
 
-            <ProductImage />
-            <ProductTitle />
-            <ProductButtons />
+            <ProductImage className="custom-image"/>
+            <ProductTitle className="text-bold"/>
+            <ProductButtons className="custom-button"/>
+
+          </ProductCard>
+
+          <ProductCard 
+            product={ product }
+            style={{
+              backgroundColor: '#70D1F8',
+            }}
+          >
+
+            <ProductImage style={{ boxShadow: '10px 10px 10px rgba(0,0,0,0.2)' }} />
+            <ProductTitle style={{ fontWeight: 'bold' }}/>
+            <ProductButtons style={{
+              display: 'flex',
+              justifyContent: 'end'
+            }} />
 
           </ProductCard>
 
